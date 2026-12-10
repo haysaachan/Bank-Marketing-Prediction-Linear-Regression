@@ -205,14 +205,6 @@ Bank-Marketing-Prediction/
    python main.py
    ```
 
-## Author
-
-**Ketut Sania Trinovi Ananda Suardana**
-
-IT Student | Machine Learning & Technology Enthusiast
-
-GitHub: [@haysaachan](https://github.com/haysaachan)
-
 ---
 
 Developed as an Artificial Intelligence course assignment.
